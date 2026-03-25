@@ -1,0 +1,222 @@
+[
+  {
+    "customer_id": "CUST001",
+    "first_name": "Alice",
+    "last_name": "Johnson",
+    "email": "alice.johnson@example.com",
+    "phone": "+1-555-0101",
+    "address": "123 Maple Street, Springfield, IL 62701",
+    "date_of_birth": "1985-03-15",
+    "account_balance": 4250.75,
+    "created_at": "2022-01-10T08:30:00Z"
+  },
+  {
+    "customer_id": "CUST002",
+    "first_name": "Bob",
+    "last_name": "Smith",
+    "email": "bob.smith@example.com",
+    "phone": "+1-555-0102",
+    "address": "456 Oak Avenue, Chicago, IL 60601",
+    "date_of_birth": "1990-07-22",
+    "account_balance": 12800.00,
+    "created_at": "2022-02-14T10:15:00Z"
+  },
+  {
+    "customer_id": "CUST003",
+    "first_name": "Carol",
+    "last_name": "Williams",
+    "email": "carol.williams@example.com",
+    "phone": "+1-555-0103",
+    "address": "789 Pine Road, Peoria, IL 61602",
+    "date_of_birth": "1978-11-05",
+    "account_balance": 875.50,
+    "created_at": "2022-03-01T14:00:00Z"
+  },
+  {
+    "customer_id": "CUST004",
+    "first_name": "David",
+    "last_name": "Brown",
+    "email": "david.brown@example.com",
+    "phone": "+1-555-0104",
+    "address": "321 Elm Court, Rockford, IL 61101",
+    "date_of_birth": "1992-06-18",
+    "account_balance": 33000.00,
+    "created_at": "2022-04-05T09:45:00Z"
+  },
+  {
+    "customer_id": "CUST005",
+    "first_name": "Eve",
+    "last_name": "Davis",
+    "email": "eve.davis@example.com",
+    "phone": "+1-555-0105",
+    "address": "654 Birch Lane, Aurora, IL 60505",
+    "date_of_birth": "1983-09-30",
+    "account_balance": 7600.25,
+    "created_at": "2022-05-20T11:30:00Z"
+  },
+  {
+    "customer_id": "CUST006",
+    "first_name": "Frank",
+    "last_name": "Miller",
+    "email": "frank.miller@example.com",
+    "phone": "+1-555-0106",
+    "address": "987 Cedar Blvd, Naperville, IL 60540",
+    "date_of_birth": "1975-12-10",
+    "account_balance": 21450.80,
+    "created_at": "2022-06-12T16:00:00Z"
+  },
+  {
+    "customer_id": "CUST007",
+    "first_name": "Grace",
+    "last_name": "Wilson",
+    "email": "grace.wilson@example.com",
+    "phone": "+1-555-0107",
+    "address": "147 Walnut Drive, Evanston, IL 60201",
+    "date_of_birth": "1995-04-25",
+    "account_balance": 1200.00,
+    "created_at": "2022-07-08T13:20:00Z"
+  },
+  {
+    "customer_id": "CUST008",
+    "first_name": "Henry",
+    "last_name": "Moore",
+    "email": "henry.moore@example.com",
+    "phone": "+1-555-0108",
+    "address": "258 Spruce Way, Joliet, IL 60432",
+    "date_of_birth": "1988-02-14",
+    "account_balance": 9875.60,
+    "created_at": "2022-08-03T07:50:00Z"
+  },
+  {
+    "customer_id": "CUST009",
+    "first_name": "Iris",
+    "last_name": "Taylor",
+    "email": "iris.taylor@example.com",
+    "phone": "+1-555-0109",
+    "address": "369 Aspen Circle, Waukegan, IL 60085",
+    "date_of_birth": "1980-08-08",
+    "account_balance": 5430.15,
+    "created_at": "2022-09-17T15:10:00Z"
+  },
+  {
+    "customer_id": "CUST010",
+    "first_name": "Jack",
+    "last_name": "Anderson",
+    "email": "jack.anderson@example.com",
+    "phone": "+1-555-0110",
+    "address": "741 Poplar Street, Champaign, IL 61820",
+    "date_of_birth": "1972-01-28",
+    "account_balance": 66000.00,
+    "created_at": "2022-10-05T12:00:00Z"
+  },
+  {
+    "customer_id": "CUST011",
+    "first_name": "Karen",
+    "last_name": "Thomas",
+    "email": "karen.thomas@example.com",
+    "phone": "+1-555-0111",
+    "address": "852 Hickory Path, Decatur, IL 62521",
+    "date_of_birth": "1993-05-17",
+    "account_balance": 3120.40,
+    "created_at": "2022-11-22T09:00:00Z"
+  },
+  {
+    "customer_id": "CUST012",
+    "first_name": "Liam",
+    "last_name": "Jackson",
+    "email": "liam.jackson@example.com",
+    "phone": "+1-555-0112",
+    "address": "963 Chestnut Ave, Bloomington, IL 61701",
+    "date_of_birth": "1987-10-02",
+    "account_balance": 18750.90,
+    "created_at": "2022-12-01T17:30:00Z"
+  },
+  {
+    "customer_id": "CUST013",
+    "first_name": "Mia",
+    "last_name": "White",
+    "email": "mia.white@example.com",
+    "phone": "+1-555-0113",
+    "address": "159 Magnolia Blvd, Springfield, IL 62702",
+    "date_of_birth": "1997-03-11",
+    "account_balance": 540.00,
+    "created_at": "2023-01-14T10:45:00Z"
+  },
+  {
+    "customer_id": "CUST014",
+    "first_name": "Noah",
+    "last_name": "Harris",
+    "email": "noah.harris@example.com",
+    "phone": "+1-555-0114",
+    "address": "357 Willow Lane, Elgin, IL 60120",
+    "date_of_birth": "1982-07-19",
+    "account_balance": 14200.30,
+    "created_at": "2023-02-28T08:00:00Z"
+  },
+  {
+    "customer_id": "CUST015",
+    "first_name": "Olivia",
+    "last_name": "Martin",
+    "email": "olivia.martin@example.com",
+    "phone": "+1-555-0115",
+    "address": "486 Sycamore Road, Schaumburg, IL 60173",
+    "date_of_birth": "1991-12-05",
+    "account_balance": 8900.70,
+    "created_at": "2023-03-10T14:15:00Z"
+  },
+  {
+    "customer_id": "CUST016",
+    "first_name": "Peter",
+    "last_name": "Garcia",
+    "email": "peter.garcia@example.com",
+    "phone": "+1-555-0116",
+    "address": "753 Dogwood Drive, Palatine, IL 60067",
+    "date_of_birth": "1969-04-23",
+    "account_balance": 102000.00,
+    "created_at": "2023-04-05T11:00:00Z"
+  },
+  {
+    "customer_id": "CUST017",
+    "first_name": "Quinn",
+    "last_name": "Martinez",
+    "email": "quinn.martinez@example.com",
+    "phone": "+1-555-0117",
+    "address": "864 Redwood Court, Arlington Heights, IL 60004",
+    "date_of_birth": "1996-09-14",
+    "account_balance": 2250.55,
+    "created_at": "2023-05-18T16:30:00Z"
+  },
+  {
+    "customer_id": "CUST018",
+    "first_name": "Rachel",
+    "last_name": "Robinson",
+    "email": "rachel.robinson@example.com",
+    "phone": "+1-555-0118",
+    "address": "975 Cypress Street, Des Plaines, IL 60016",
+    "date_of_birth": "1984-06-30",
+    "account_balance": 27300.00,
+    "created_at": "2023-06-22T09:30:00Z"
+  },
+  {
+    "customer_id": "CUST019",
+    "first_name": "Samuel",
+    "last_name": "Clark",
+    "email": "samuel.clark@example.com",
+    "phone": "+1-555-0119",
+    "address": "135 Juniper Way, Orland Park, IL 60462",
+    "date_of_birth": "1977-11-07",
+    "account_balance": 45600.25,
+    "created_at": "2023-07-15T13:00:00Z"
+  },
+  {
+    "customer_id": "CUST020",
+    "first_name": "Tina",
+    "last_name": "Lewis",
+    "email": "tina.lewis@example.com",
+    "phone": "+1-555-0120",
+    "address": "246 Hawthorn Blvd, Tinley Park, IL 60477",
+    "date_of_birth": "1989-02-20",
+    "account_balance": 6780.00,
+    "created_at": "2023-08-01T10:00:00Z"
+  }
+]
